@@ -18,7 +18,7 @@ export const pl: LangContent = {
   htmlLang: "pl",
   label: "Polski",
   audience: "Podróżni z polskim paszportem",
-  siteName: "NZeTA Przewodnik",
+  siteName: "Przewodnik NZeTA",
   tagline: "Zezwolenie na podróż do Nowej Zelandii wyjaśnione krok po kroku",
   homeTitle: `NZeTA dla Polaków: łącznie ${F.totalApp}, ważna ${F.validYears} lata`,
   homeDescription: `Przewodnik po NZeTA w języku polskim: opłata za wniosek ${F.feeApp} plus opłata IVL ${F.ivl}, razem ${F.totalApp}. Ważna ${F.validYears} lata, pobyt do ${F.stayMonths} miesięcy przy każdym wjeździe.`,

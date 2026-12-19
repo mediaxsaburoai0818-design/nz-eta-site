@@ -18,7 +18,7 @@ export const cs: LangContent = {
   htmlLang: "cs",
   label: "Čeština",
   audience: "Cestující s českým cestovním pasem",
-  siteName: "NZeTA Průvodce",
+  siteName: "Průvodce NZeTA",
   tagline: "Cestovní povolení na Nový Zéland vysvětlené krok za krokem",
   homeTitle: `NZeTA pro Čechy: celkem ${F.totalApp}, platnost ${F.validYears} roky`,
   homeDescription: `Průvodce NZeTA v češtině: poplatek za žádost ${F.feeApp} plus poplatek IVL ${F.ivl}, dohromady ${F.totalApp}. Platnost ${F.validYears} roky, pobyt až ${F.stayMonths} měsíce při každém vstupu.`,

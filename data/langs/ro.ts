@@ -18,7 +18,7 @@ export const ro: LangContent = {
   htmlLang: "ro",
   label: "Română",
   audience: "Călători cu pașaport românesc",
-  siteName: "NZeTA Ghid",
+  siteName: "Ghid NZeTA",
   tagline: "Autorizația de călătorie pentru Noua Zeelandă, explicată pas cu pas",
   homeTitle: `NZeTA pentru cetățenii români: ${F.totalApp} în total, valabilă ${F.validYears} ani`,
   homeDescription: `Ghid în limba română despre NZeTA: taxa de solicitare ${F.feeApp} plus taxa IVL de ${F.ivl}, în total ${F.totalApp}. Valabilă ${F.validYears} ani, ședere de până la ${F.stayMonths} luni la fiecare intrare.`,
