@@ -7,6 +7,8 @@ import type { LangPage } from "./_schema";
 // ── 2026-12-19 追加言語（okina「B：60行すべて作って更新して」）。1言語＝{code}.ts / {code}-guides.ts / {code}-practical.ts
 import { fr } from "./fr";
 import { frGuides } from "./fr-guides";
+import { es } from "./es";
+import { esGuides } from "./es-guides";
 // NEW-LANG-IMPORTS
 
 /**
@@ -33,6 +35,7 @@ export const LANGS: Record<string, LangContent> = {
   de: withGuides(de, deGuides),
   ko: withGuides(ko, koGuides),
   "fr": added(fr, frGuides),
+  "es": added(es, esGuides),
   // NEW-LANG-ENTRIES
 };
 export const LANG_CODES = Object.keys(LANGS);
