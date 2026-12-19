@@ -39,6 +39,8 @@ import { he } from "./he";
 import { heGuides } from "./he-guides";
 import { zhTw } from "./zh-tw";
 import { zhTwGuides } from "./zh-tw-guides";
+import { ja } from "./ja";
+import { jaGuides } from "./ja-guides";
 // NEW-LANG-IMPORTS
 
 /**
@@ -81,6 +83,7 @@ export const LANGS: Record<string, LangContent> = {
   "hr": added(hr, hrGuides),
   "he": added(he, heGuides),
   "zh-tw": added(zhTw, zhTwGuides),
+  "ja": added(ja, jaGuides),
   // NEW-LANG-ENTRIES
 };
 export const LANG_CODES = Object.keys(LANGS);
