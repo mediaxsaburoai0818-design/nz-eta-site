@@ -23,6 +23,8 @@ import { da } from "./da";
 import { daGuides } from "./da-guides";
 import { no } from "./no";
 import { noGuides } from "./no-guides";
+import { fi } from "./fi";
+import { fiGuides } from "./fi-guides";
 // NEW-LANG-IMPORTS
 
 /**
@@ -57,6 +59,7 @@ export const LANGS: Record<string, LangContent> = {
   "pt": added(pt, ptGuides),
   "da": added(da, daGuides),
   "no": added(no, noGuides),
+  "fi": added(fi, fiGuides),
   // NEW-LANG-ENTRIES
 };
 export const LANG_CODES = Object.keys(LANGS);
