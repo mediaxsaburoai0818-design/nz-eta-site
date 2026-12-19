@@ -11,6 +11,8 @@ import { es } from "./es";
 import { esGuides } from "./es-guides";
 import { it } from "./it";
 import { itGuides } from "./it-guides";
+import { nl } from "./nl";
+import { nlGuides } from "./nl-guides";
 // NEW-LANG-IMPORTS
 
 /**
@@ -39,6 +41,7 @@ export const LANGS: Record<string, LangContent> = {
   "fr": added(fr, frGuides),
   "es": added(es, esGuides),
   "it": added(it, itGuides),
+  "nl": added(nl, nlGuides),
   // NEW-LANG-ENTRIES
 };
 export const LANG_CODES = Object.keys(LANGS);
