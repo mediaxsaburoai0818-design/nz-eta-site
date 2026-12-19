@@ -13,27 +13,28 @@ const langs = readdirSync("data/langs")
   .map((f) => {
     const dir = f.replace(/\.ts$/, "");
     const m = readFileSync(join("data/langs", f), "utf8").match(/htmlLang:\s*"([^"]+)"/);
-    return { dir, htmlLang: m ? m[1] : dir };
+    const rtl = /dir:\s*"rtl"/.test(readFileSync(join("data/langs", f), "utf8"));
+    return { dir, htmlLang: m ? m[1] : dir, rtl };
   });
 
 let fixed = 0;
-function walk(dir, lang) {
+function walk(dir, lang, rtl) {
   for (const e of readdirSync(dir)) {
     const p = join(dir, e);
-    if (statSync(p).isDirectory()) walk(p, lang);
+    if (statSync(p).isDirectory()) walk(p, lang, rtl);
     else if (e.endsWith(".html")) {
       const s = readFileSync(p, "utf8");
       if (s.includes('<html lang="en"')) {
-        writeFileSync(p, s.replace('<html lang="en"', `<html lang="${lang}"`));
+        writeFileSync(p, s.replace('<html lang="en"', `<html lang="${lang}"${rtl ? ' dir="rtl"' : ""}`));
         fixed++;
       }
     }
   }
 }
-for (const { dir: d, htmlLang } of langs) {
+for (const { dir: d, htmlLang, rtl } of langs) {
   const dir = join(OUT, d);
   try { statSync(dir); } catch { continue; }
-  walk(dir, htmlLang);
+  walk(dir, htmlLang, rtl);
 }
 console.log(
   `fix-lang-attr: ${langs.map((l) => `${l.dir}→${l.htmlLang}`).join(", ")} / ${fixed}ファイルの <html lang> を修正`,

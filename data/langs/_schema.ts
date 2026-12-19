@@ -34,6 +34,8 @@ export type LangContent = {
   code: string;
   /** <html lang> に入れる値 */
   htmlLang: string;
+  /** 右から左の言語（he）だけ "rtl"。scripts/fix-lang-attr.mjs が <html dir> に入れる */
+  dir?: "rtl";
   /** 言語切替に出す表示名（その言語での自称） */
   label: string;
   /** 対象読者（どの国のパスポート保持者に向けて書いたか） */

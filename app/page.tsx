@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     `NZeTA guide: ${F.feeApp} in the app or ${F.feeWeb} online, plus the ${F.ivl} IVL — about ${F.totalApp}–${F.totalWeb} in total. Valid ${F.validYears} years, up to ${F.stayDays} days per visit.`,
   alternates: {
     canonical: `${SITE}/`,
-    languages: { en: `${SITE}/`, ...Object.fromEntries(LANG_CODES.map((c) => [LANGS[c].htmlLang, `${SITE}/${c}/`])) },
+    languages: { en: `${SITE}/`, ...Object.fromEntries(LANG_CODES.map((c) => [LANGS[c].htmlLang, `${SITE}/${c}/`])), "x-default": `${SITE}/` },
   },
   openGraph: {
     title: `NZeTA: ${F.totalApp} all in, valid ${F.validYears} years`,

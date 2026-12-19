@@ -28,6 +28,7 @@ export function generateStaticParams() {
 export const hreflangs = {
   en: `${SITE}/`,
   ...Object.fromEntries(LANG_CODES.map((c) => [LANGS[c].htmlLang, `${SITE}/${c}/`])),
+  "x-default": `${SITE}/`,
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
